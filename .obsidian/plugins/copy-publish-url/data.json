@@ -1,0 +1,9 @@
+{
+  "homeNote": "ops学习笔记",
+  "publishPath": "https://github.com/ops-yang/obsidianblog/",
+  "enableContext": false,
+  "enableOpenUrl": true,
+  "enableGithub": false,
+  "remoteUrl": "",
+  "branch": "main"
+}
